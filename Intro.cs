@@ -562,6 +562,3 @@ public static class Program
 //         }
 //     }
 // }
-=======
- */
->>>>>>> faafe6f (Описание изменений)
