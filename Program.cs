@@ -4,17 +4,18 @@
 
 public static class Program
 {
-    public static void Main()
-    {
- 
+   public static void Main()
+{
+    Console.Clear();
+    Console.CursorVisible = false;
 
-  TitleScreen.Show();
-    TitleScreen.Greeting();
+    Sprites.Draw(Sprites.Soldier, 10, 15, ConsoleColor.Green);
+    Sprites.Draw(Sprites.Drone, 10, 3, ConsoleColor.Red);
 
-    Game.Run();
-    
-}       
+    Console.ReadKey(true);
 }
+}       
+
     
 
 

@@ -289,11 +289,6 @@ public static class Program
     }
 }
 
-<<<<<<< HEAD
-
-  
-=======
->>>>>>> faafe6f (Описание изменений)
  using System;
 
 
@@ -328,8 +323,7 @@ public static class Program
         }
     }
 }
-<<<<<<< HEAD
-*/
+
  
 // using System;
 // using System.Linq;
